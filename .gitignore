@@ -1,0 +1,125 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+secrets/
+instance/secrets/
+
+# ==========================================
+# Flask & Application
+# ==========================================
+instance/
+.webassets-cache/
+.pytest_cache/
+.flaskenv.local
+
+# ==========================================
+# Database
+# ==========================================
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+
+# ==========================================
+# Uploads & User Data
+# ==========================================
+app/static/uploads/*
+!app/static/uploads/.gitkeep
+
+uploads/
+media/
+storage/
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+log/
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+pytestdebug.log
+test-results/
+
+# ==========================================
+# IDEs & Editors
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ==========================================
+# Operating System
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# Temporary Files
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.rej
+
+# ==========================================
+# Build & Cache
+# ==========================================
+.cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyright/
+.pyre/
+
+# ==========================================
+# Documentation / Generated Files
+# ==========================================
+docs/_build/
+site/
